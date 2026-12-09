@@ -1,0 +1,14 @@
+# Local learner data and credentials (never commit)
+.env
+.env.*
+!.env.example
+*.xlsx
+*.csv
+*.log
+private/
+local/
+credentials.json
+
+# Generated build archives
+dist/
+__pycache__/

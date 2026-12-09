@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.0-alpha.2
+
+Experimental portable pre-release; behavioural validation pending. Active development paused.
+
+- Maintain seven separate source modules and generate a self-contained `SKILL.md` with no mandatory reference retrieval.
+- Simplify shared policies and mode workflows through a necessity audit.
+- Allow related questions when appropriate, encourage independent exploration and useful visual aids, and suppress routine no-change tracking notifications.
+- Retain optional evidence-based proficiency tracking and existing spreadsheet schemas.
+- Target cross-platform portability; compatibility and effectiveness are not yet validated.
+
+## v2.0-alpha.1 (development milestone)
+
+- Refactored the monolithic specification into a router, shared policies, four modes and a proficiency module.
+- Preliminary tests reported inconsistent reference loading, motivating the self-contained deployment build.
+
 ## v1.4.0-beta
 
 Distributable release candidate; behavioural validation pending.

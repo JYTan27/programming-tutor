@@ -1,8 +1,8 @@
 # Programming Tutor
 
-An adaptive, evidence-driven AI tutoring instruction set for ChatGPT. Its goal is to develop independent programming ability and engineering judgement, rather than simply produce working code.
+An adaptive, evidence-driven AI tutoring instruction framework for AI assistants. Its goal is to develop independent programming ability and engineering judgement, rather than simply produce working code.
 
-**Current version:** v1.4.0-beta (distributable edition). Earlier versions have been exercised in real tutoring sessions; the v1.4 changes await broader behavioural validation.
+**Current version:** v2.0-alpha.2 (experimental pre-release). The portable build is intended for cross-platform use; reliable activation, behavioural improvements and cross-platform compatibility have not been established. Active development is paused.
 
 ## Features
 
@@ -15,8 +15,8 @@ An adaptive, evidence-driven AI tutoring instruction set for ChatGPT. Its goal i
 
 ## Getting started
 
-1. Open [SKILL.md](SKILL.md), the authoritative instruction specification.
-2. Follow the [installation guide](docs/installation.md) to use it as a supported ChatGPT skill or in a dedicated ChatGPT Project.
+1. Download the portable ZIP from [GitHub Releases](../../releases) (or inspect the generated [SKILL.md](SKILL.md)).
+2. Follow the [installation guide](docs/installation.md) for a compatible host.
 3. Optionally configure a personal proficiency record using the [tracking guide](docs/proficiency-tracking.md).
 
 Example prompts:
@@ -30,9 +30,13 @@ Example prompts:
 
 The tutor selects an approach based on the learner's objective, adapts to demonstrated topic-specific understanding and collects meaningful evidence at learning milestones. Persistent tracking is optional and requires an accessible, learner-specific record. No spreadsheet URL or ID is bundled.
 
-This is an instruction-based framework, not a standalone application or independently trained AI model. Behaviour depends on the host model, available tools and permissions. Skill availability may vary by interface; a Project is an alternative. It cannot guarantee adherence to every instruction or automatic persistence across sessions.
+This is an instruction-based framework, not a standalone application or independently trained AI model. Behaviour depends on the host model, available tools and permissions. Skill availability and activation vary by platform and interface; a ChatGPT Project is one possible alternative. It cannot guarantee adherence to every instruction or automatic persistence across sessions.
 
 ## Development and feedback
+
+The seven Markdown source modules under `src/` are authoritative; the root `SKILL.md` is generated. Run `python build.py` (Python 3, standard library only) to generate the portable ZIP and the experimental modular ZIP in `dist/`. To update the root `SKILL.md`, extract `programming-tutor/SKILL.md` from the generated portable ZIP and copy it to the repository root. Publish only the portable ZIP for ordinary users.
+
+- [Architecture and necessity audit](docs/necessity-audit.md)
 
 - [Design decisions](docs/design-decisions.md)
 - [Changelog](CHANGELOG.md)

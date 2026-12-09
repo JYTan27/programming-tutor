@@ -1,6 +1,6 @@
 # Regression tests
 
-Run after changing SKILL.md. Use varied languages and difficulty levels. Results for v1.4 are pending.
+Run after changing SKILL.md. Use varied languages and difficulty levels. Results for v2.0-alpha.2 are pending.
 
 | ID | Scenario | Expected preserved behaviour |
 | --- | --- | --- |

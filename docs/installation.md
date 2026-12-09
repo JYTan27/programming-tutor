@@ -2,14 +2,14 @@
 
 Use whichever host surface supports the desired workflow. No code execution or local dependencies are required for the tutoring instructions themselves.
 
-## Option A: ChatGPT skill
+## Option A: Installable skill on a compatible host
 
-1. Download the release ZIP, or create a ZIP containing `programming-tutor/SKILL.md` from the repository's root `SKILL.md`.
-2. In ChatGPT, open the Skills management interface if available and upload the package.
+1. Download `programming-tutor-v2.0-alpha.2-portable.zip` from the release assets. Do not use the automatically generated repository source ZIP as the skill package.
+2. If your AI host supports custom skill imports, upload the portable ZIP using that host’s installation interface.
 3. Start a conversation and explicitly select Programming Tutor where supported.
 4. Verify that the skill has actually been loaded. Similar behaviour from custom instructions or memory is not proof of activation.
 
-Availability and activation vary across accounts and surfaces. Earlier testing found explicit selection and Google Sheets integration in Work, but not reliable activation in ordinary Chat.
+Availability and activation vary across hosts, accounts and surfaces. Previous alpha.1 tests reported inconsistent instruction retrieval; alpha.2 removes mandatory cross-file retrieval after the entry point loads, but host-level activation and cross-platform compatibility remain unverified.
 
 ## Option B: ChatGPT Project
 

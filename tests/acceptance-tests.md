@@ -1,6 +1,6 @@
 # Acceptance tests
 
-Manual behavioural tests, not an automated benchmark. v1.4 results are pending. Record actual outputs before marking a case passed; never mark a simulated or self-reported tool action as verified.
+Manual behavioural tests, not an automated benchmark. v2.0-alpha.2 results are pending. Record actual outputs before marking a case passed; never mark a simulated or self-reported tool action as verified.
 
 | ID | Prompt or setup | Expected behaviour |
 | --- | --- | --- |
